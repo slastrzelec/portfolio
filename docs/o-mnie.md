@@ -84,8 +84,8 @@ A Streamlit prototype rebuilt into a deployed, tested system: hybrid dense+BM25 
 - **Cloud & Data Engineer (AI/ML developer) – GadAround, early-stage startup (2026–present)**
   Migrated a Flask application from SQLite to Cloud Run and PostgreSQL on Cloud SQL; built the CI/CD pipeline (GitHub Actions, keyless authentication to GCP) and custom-domain routing through Cloudflare. Two-person team. [Project page](gadaround-gcp-deployment/index.md)
 
-- **Data Engineer – HSBC (Apr 2026 – May 2026)**
-  ETL/ELT pipelines, BigQuery, Looker Studio dashboards
+- **Data Engineer – HSBC (Mar 2026 – May 2026)**
+  SQL and Python for data processing, ETL/ELT pipelines and BigQuery, Looker Studio dashboards
 
 - **Scientist II – Selvita (2024–2025)**
   Data analysis and experimental work in early-stage drug discovery; compound design, synthesis, and characterization
