@@ -1,6 +1,6 @@
 # About Me
 
-<img src="../dowod.jpg" alt="Sławomir Strzelec" width="250" style="float: right; margin-left: 20px; margin-bottom: 20px; border-radius: 10px;">
+<img src="../portrait.jpg" alt="Sławomir Strzelec presenting at a conference" width="250" style="float: right; margin-left: 20px; margin-bottom: 20px; border-radius: 10px;">
 
 <p>
 Hello! 👋  
