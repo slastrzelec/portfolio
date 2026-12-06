@@ -48,6 +48,9 @@ MCP clients: Claude Desktop (stdio) | LangGraph agent (stdio) | any client (HTTP
    RAG REST API: /search (retrieval only), /query (LLM answer), /documents
 ```
 
+![Claude Desktop calling the server's search_papers and list_papers tools and answering with document citations](claude_desktop_demo.png)
+*The server in Claude Desktop: the tool calls with their arguments, then an answer that cites file names returned by the corpus, including the paper that is indexed twice.*
+
 - **Tools:** `search_papers` (passages, no LLM cost), `ask_papers` (grounded answer with sources; paid, budgeted, never retried), `list_papers` (corpus inventory). A resource `papers://index` and a prompt `literature_summary` complete the MCP surface. All tools are annotated read-only and return structured output with a published schema.
 - **Server calls the API instead of importing the RAG code:** a clean boundary keeps the LLM key out of the server and lets the server be tested against an HTTP-level fake. A small retrieval-only `/search` endpoint was added to the RAG API for this, in a reviewed pull request with its own tests.
 - **Own MCP-to-LangChain adapter:** `langchain-mcp-adapters` does not support version 2 of the MCP Python SDK, so about 40 lines convert the server's tools, with their exact schemas, into LangChain tools.
@@ -82,7 +85,8 @@ MCP clients: Claude Desktop (stdio) | LangGraph agent (stdio) | any client (HTTP
 - Answer quality and faithfulness: the RAG project's RAGAs evaluation covers that; here only tool choice and the presence of a citation are scored.
 - The agent's behaviour with a real model in CI: it is measured by the evaluation above, not asserted by tests.
 - Load and concurrency; budgets shared across several server processes.
-- The MCP OAuth flow; Claude Desktop (a configuration is provided but was not tried end to end).
+- The MCP OAuth flow.
+- Claude Desktop beyond one manual end-to-end session on Windows (not automated).
 
 ## Limitations
 
