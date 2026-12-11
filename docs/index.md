@@ -64,6 +64,7 @@ My background is in chemistry and nanotechnology, which is why I care about meas
 
 **AI and ML**
 
+* [👻 Ghost Data Audit (GDPR deletion audit · Evidence-backed plans · Streamlit)](ghost-data-audit/index.md)
 * [🔍 SEM Nanostructure Classifier (PyTorch · ConvNeXt · Leakage-free evaluation)](sem-nanostructure-classifier/index.md)
 * [🏺 Cuneiform Sign Classifier (PyTorch · Grad-CAM · HF Hub)](20_cuneiform-sign-classifier/index.md)
 * [🤖 Scientific Research Agent (LangChain · LangGraph · LangFuse)](research-agent-langchain/index.md)
